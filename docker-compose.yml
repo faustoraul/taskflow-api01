@@ -1,23 +1,15 @@
 services:
-  # ---------- API ----------
   api:
     build: ./api
     image: taskflow-api:prod
     environment:
       PORT: 3000
       MONGO_URI: mongodb://faustod910_db_user:FP4yUhabv08Z534q@ac-aruzhns-shard-00-00.tbwwmrw.mongodb.net:27017,ac-aruzhns-shard-00-01.tbwwmrw.mongodb.net:27017,ac-aruzhns-shard-00-02.tbwwmrw.mongodb.net:27017/taskflow?ssl=true&replicaSet=atlas-bcqd5k-shard-0&authSource=admin&appName=Cluster0
-      CORS_ORIGIN: http://localhost:8080
+      CORS_ORIGIN: "*"
     ports:
       - "3000:3000"
-    healthcheck:
-      test: ["CMD", "wget", "-qO-", "http://localhost:3000/health"]
-      interval: 10s
-      timeout: 3s
-      retries: 3
-      start_period: 10s
     restart: unless-stopped
 
-  # ---------- Frontend ----------
   web:
     build:
       context: ./web
