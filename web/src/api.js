@@ -1,6 +1,6 @@
 // Vite reemplaza import.meta.env.VITE_API_URL en tiempo de build.
 // En Docker el valor llega con --build-arg VITE_API_URL=...
-export const API_URL = import.meta.env.VITE_API_URL;
+export const API_URL = import.meta.env.VITE_API_URL || 'https://taskflow-api01.onrender.com';
 
 async function pedir(ruta, opciones = {}) {
   const res = await fetch(`${API_URL}/api/tareas${ruta}`, {
