@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TaskFlow</title>
-    <!-- AQUÍ ENLAZAMOS EL CSS NUEVO -->
-    <link rel="stylesheet" href="styles.css">
+    <!-- Enlace al CSS (asegúrate de que la ruta coincida con tu proyecto) -->
+    <link rel="stylesheet" href="src/styles.css">
 </head>
 <body>
 
@@ -22,19 +22,57 @@
         <h2>*Tareas en la nube *</h2>
         <p class="subtitulo">5 tareas · 5 pendientes</p>
 
+        <!-- ========================================== -->
+        <!-- DASHBOARD DE ESTADÍSTICAS (NUEVO)          -->
+        <!-- ========================================== -->
+        <div class="dashboard">
+            <div class="dash-card">
+                <div class="dash-icon">📋</div>
+                <div class="dash-info">
+                    <h3>Total</h3>
+                    <p id="stat-total">5</p>
+                </div>
+            </div>
+            
+            <div class="dash-card">
+                <div class="dash-icon">✅</div>
+                <div class="dash-info">
+                    <h3>Completadas</h3>
+                    <p id="stat-completadas">0</p>
+                </div>
+            </div>
+            
+            <div class="dash-card">
+                <div class="dash-icon">⏳</div>
+                <div class="dash-info">
+                    <h3>Pendientes</h3>
+                    <p id="stat-pendientes">5</p>
+                </div>
+            </div>
+            
+            <div class="dash-card">
+                <div class="dash-icon">🔥</div>
+                <div class="dash-info">
+                    <h3>Prioridad Alta</h3>
+                    <p id="stat-alta">1</p>
+                </div>
+            </div>
+        </div>
+        <!-- ========================================== -->
+
         <!-- Formulario para agregar tarea -->
         <div class="form-tarea">
-            <input type="text" placeholder="Nueva tarea...">
-            <select>
+            <input type="text" id="input-tarea" placeholder="Nueva tarea...">
+            <select id="select-prioridad">
                 <option value="media">Media</option>
                 <option value="alta">Alta</option>
                 <option value="baja">Baja</option>
             </select>
-            <button>Agregar</button>
+            <button id="btn-agregar">Agregar</button>
         </div>
 
         <!-- Lista de Tareas -->
-        <ul class="lista-tareas">
+        <ul class="lista-tareas" id="lista-tareas">
             
             <!-- Tarea 1 -->
             <li class="task-item">
@@ -104,7 +142,7 @@
         </ul>
     </main>
 
-    <!-- Tu script de JS iría aquí abajo -->
-    <!-- <script src="app.js"></script> -->
+    <!-- Tu script de JS (si lo tienes, asegúrate de enlazarlo aquí) -->
+    <!-- <script src="src/app.js"></script> -->
 </body>
 </html>

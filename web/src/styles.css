@@ -194,3 +194,69 @@ h2, .titulo-principal {
 .btn-editar {
     color: #3b82f6;
 }
+
+/* =========================================
+   7. DASHBOARD / ESTADÍSTICAS (NUEVO)
+   ========================================= */
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.dash-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border: 1px solid #e2e8f0;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.dash-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.dash-icon {
+    font-size: 1.8rem;
+    background-color: #f1f5f9;
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dash-info h3 {
+    margin: 0;
+    font-size: 0.8rem;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.dash-info p {
+    margin: 5px 0 0 0;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+/* Colores específicos para los números */
+.dash-card:nth-child(1) .dash-info p { color: #3b82f6; } /* Total - Azul */
+.dash-card:nth-child(2) .dash-info p { color: #10b981; } /* Completadas - Verde */
+.dash-card:nth-child(3) .dash-info p { color: #f59e0b; } /* Pendientes - Naranja */
+.dash-card:nth-child(4) .dash-info p { color: #ef4444; } /* Alta - Rojo */
+
+/* Hacerlo responsive para celulares */
+@media (max-width: 600px) {
+    .dashboard {
+        grid-template-columns: 1fr 1fr; 
+    }
+}
