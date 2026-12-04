@@ -1,3 +1,5 @@
+import React from 'react';
+import ReactDOM from 'react-dom/client';
 import { useState } from 'react';
 import './styles.css'; // Asegúrate de que esta ruta sea correcta
 
@@ -137,4 +139,9 @@ function App() {
   );
 }
 
-export default App;
+// ESTA ES LA PARTE QUE FALTABA PARA QUE NO SALGA EN BLANCO
+ReactDOM.createRoot(document.getElementById('root')).render(
+  <React.StrictMode>
+    <App />
+  </React.StrictMode>
+);
