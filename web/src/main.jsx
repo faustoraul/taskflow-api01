@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import './styles.css'; // Asegúrate de que esta ruta sea correcta
 
 function App() {
