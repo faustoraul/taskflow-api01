@@ -260,3 +260,16 @@ h2, .titulo-principal {
         grid-template-columns: 1fr 1fr; 
     }
 }
+
+/* Estilo para cuando estamos editando una tarea */
+.input-edicion {
+    width: 100%;
+    border: 1px solid #3b82f6;
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-size: 1rem;
+    font-family: inherit;
+    outline: none;
+    background-color: #f8fafc;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
