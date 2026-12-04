@@ -1,148 +1,15 @@
 <!DOCTYPE html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>TaskFlow</title>
-    <!-- Enlace al CSS (asegúrate de que la ruta coincida con tu proyecto) -->
-    <link rel="stylesheet" href="src/styles.css">
-</head>
-<body>
-
-    <!-- Barra Superior -->
-    <header>
-        <div class="logo">TaskFlow</div>
-        <div style="font-size: 0.85rem; color: #94a3b8;">
-            API: https://taskflow-api-sha-7218e88.onrender.com
-        </div>
-    </header>
-
-    <!-- Contenido Principal -->
-    <main>
-        <h2>*Tareas en la nube *</h2>
-        <p class="subtitulo">5 tareas · 5 pendientes</p>
-
-        <!-- ========================================== -->
-        <!-- DASHBOARD DE ESTADÍSTICAS (NUEVO)          -->
-        <!-- ========================================== -->
-        <div class="dashboard">
-            <div class="dash-card">
-                <div class="dash-icon">📋</div>
-                <div class="dash-info">
-                    <h3>Total</h3>
-                    <p id="stat-total">5</p>
-                </div>
-            </div>
-            
-            <div class="dash-card">
-                <div class="dash-icon">✅</div>
-                <div class="dash-info">
-                    <h3>Completadas</h3>
-                    <p id="stat-completadas">0</p>
-                </div>
-            </div>
-            
-            <div class="dash-card">
-                <div class="dash-icon">⏳</div>
-                <div class="dash-info">
-                    <h3>Pendientes</h3>
-                    <p id="stat-pendientes">5</p>
-                </div>
-            </div>
-            
-            <div class="dash-card">
-                <div class="dash-icon">🔥</div>
-                <div class="dash-info">
-                    <h3>Prioridad Alta</h3>
-                    <p id="stat-alta">1</p>
-                </div>
-            </div>
-        </div>
-        <!-- ========================================== -->
-
-        <!-- Formulario para agregar tarea -->
-        <div class="form-tarea">
-            <input type="text" id="input-tarea" placeholder="Nueva tarea...">
-            <select id="select-prioridad">
-                <option value="media">Media</option>
-                <option value="alta">Alta</option>
-                <option value="baja">Baja</option>
-            </select>
-            <button id="btn-agregar">Agregar</button>
-        </div>
-
-        <!-- Lista de Tareas -->
-        <ul class="lista-tareas" id="lista-tareas">
-            
-            <!-- Tarea 1 -->
-            <li class="task-item">
-                <div class="task-left">
-                    <input type="checkbox">
-                    <span>Realiza el inventario</span>
-                </div>
-                <div class="task-right">
-                    <span class="badge-media">Media</span>
-                    <button class="icon-btn btn-editar" title="Editar">✏️</button>
-                    <button class="icon-btn btn-eliminar" title="Eliminar">✖️</button>
-                </div>
-            </li>
-
-            <!-- Tarea 2 -->
-            <li class="task-item">
-                <div class="task-left">
-                    <input type="checkbox">
-                    <span>Realizar la compra de la casa</span>
-                </div>
-                <div class="task-right">
-                    <span class="badge-alta">Alta</span>
-                    <button class="icon-btn btn-editar" title="Editar">✏️</button>
-                    <button class="icon-btn btn-eliminar" title="Eliminar">✖️</button>
-                </div>
-            </li>
-
-            <!-- Tarea 3 -->
-            <li class="task-item">
-                <div class="task-left">
-                    <input type="checkbox">
-                    <span>Limpiar la casa</span>
-                </div>
-                <div class="task-right">
-                    <span class="badge-media">Media</span>
-                    <button class="icon-btn btn-editar" title="Editar">✏️</button>
-                    <button class="icon-btn btn-eliminar" title="Eliminar">✖️</button>
-                </div>
-            </li>
-
-            <!-- Tarea 4 -->
-            <li class="task-item">
-                <div class="task-left">
-                    <input type="checkbox">
-                    <span>llamar a pedro</span>
-                </div>
-                <div class="task-right">
-                    <span class="badge-media">Media</span>
-                    <button class="icon-btn btn-editar" title="Editar">✏️</button>
-                    <button class="icon-btn btn-eliminar" title="Eliminar">✖️</button>
-                </div>
-            </li>
-
-            <!-- Tarea 5 -->
-            <li class="task-item">
-                <div class="task-left">
-                    <input type="checkbox">
-                    <span>fausto</span>
-                </div>
-                <div class="task-right">
-                    <span class="badge-media">Media</span>
-                    <button class="icon-btn btn-editar" title="Editar">✏️</button>
-                    <button class="icon-btn btn-eliminar" title="Eliminar">✖️</button>
-                </div>
-            </li>
-
-        </ul>
-    </main>
-
-    <!-- Tu script de JS (si lo tienes, asegúrate de enlazarlo aquí) -->
-    <!-- <script src="src/app.js"></script> -->
-</body>
+  </head>
+  <body>
+    <!-- React inyectará TODA tu aplicación dentro de este div -->
+    <div id="root"></div>
+    
+    <!-- Aquí se carga tu archivo main.jsx -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
